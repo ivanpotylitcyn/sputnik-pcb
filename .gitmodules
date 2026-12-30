@@ -1,0 +1,3 @@
+[submodule "sputnik-fw"]
+	path = sputnik-fw
+	url = git@github.com:ivanpotylitcyn/sputnik-fw.git

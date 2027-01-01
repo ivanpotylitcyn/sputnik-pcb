@@ -1,0 +1,4 @@
+(sym_lib_table
+    (version 7)
+    (lib (name "ant-sputnik") (type "KiCad") (uri "${KIPRJMOD}/../ant-pcb-lib/kicad/ant-sputnik.kicad_sym") (options "") (descr "Sputnik pilot symbol library"))
+)
